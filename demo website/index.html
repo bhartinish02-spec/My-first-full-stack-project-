@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechNova Solutions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">TechNova</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to TechNova Solutions</h1>
+        <p>We build modern websites, apps, and digital solutions for your business growth.</p>
+    </div>
+
+    <div class="login-card">
+        <h2>Login</h2>
+        <form onsubmit="return loginCheck()">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+            <p id="msg"></p>
+        </form>
+    </div>
+</section>
+
+<script>
+function loginCheck() {
+    let u = document.getElementById("username").value;
+    let p = document.getElementById("password").value;
+
+    if(u === "admin" && p === "1234"){
+        document.getElementById("msg").innerHTML = "Login Successful ✅";
+        document.getElementById("msg").style.color = "#00ff99";
+    } else {
+        document.getElementById("msg").innerHTML = "Wrong Username/Password ❌";
+        document.getElementById("msg").style.color = "red";
+    }
+    return false;
+}
+</script>
+
+</body>
+</html>
